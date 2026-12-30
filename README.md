@@ -6,10 +6,10 @@ Give an AI agent a task without leaving the editor. It works on its own at [auto
 
 ## Install
 
-In Pulsar open **Settings, Install**, search for `automatio` and press **Install**. Or run:
+Run this in a terminal, and restart Pulsar:
 
 ```
-pulsar -p install automatio
+pulsar -p install automatio-co/automatio-pulsar
 ```
 
 ## Commands
