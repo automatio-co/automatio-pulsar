@@ -1,0 +1,22 @@
+{
+  "menu": [
+    {
+      "label": "Packages",
+      "submenu": [
+        {
+          "label": "Automatio",
+          "submenu": [
+            { "label": "Run Task", "command": "automatio:run-task" },
+            { "label": "Run Task with Selection", "command": "automatio:run-task-with-selection" },
+            { "label": "Read Web Page", "command": "automatio:read-web-page" },
+            { "type": "separator" },
+            { "label": "Generate API Key", "command": "automatio:generate-api-key" }
+          ]
+        }
+      ]
+    }
+  ],
+  "context-menu": {
+    "atom-text-editor:not([mini])": [{ "label": "Automatio: Run Task with Selection", "command": "automatio:run-task-with-selection" }]
+  }
+}

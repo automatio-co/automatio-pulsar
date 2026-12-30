@@ -1,0 +1,46 @@
+{
+  "name": "automatio",
+  "version": "1.0.0",
+  "description": "Give an AI agent a task from the editor, and get its answer as a Markdown file in a new tab",
+  "main": "./lib/main",
+  "keywords": [
+    "ai",
+    "agent",
+    "ai-agent",
+    "research",
+    "web-search",
+    "markdown",
+    "automatio"
+  ],
+  "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/automatio-co/automatio-pulsar"
+  },
+  "bugs": {
+    "url": "https://github.com/automatio-co/automatio-pulsar/issues"
+  },
+  "homepage": "https://automatio.ai",
+  "engines": {
+    "atom": ">=1.0.0 <2.0.0",
+    "node": ">=14"
+  },
+  "dependencies": {},
+  "configSchema": {
+    "apiKey": {
+      "title": "API key",
+      "description": "Generate it at [automatio.ai](https://automatio.ai/integrations?tab=api-keys): tick **Agent runs** for tasks and **Data tools** for reading pages. **Max credits per job** limits what one task can spend. Pulsar keeps it as plain text in `config.cson`.",
+      "type": "string",
+      "default": "",
+      "order": 1
+    }
+  },
+  "consumedServices": {
+    "status-bar": {
+      "versions": {
+        "^1.0.0": "consumeStatusBar"
+      }
+    }
+  }
+}
