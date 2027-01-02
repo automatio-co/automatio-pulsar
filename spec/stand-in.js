@@ -2,7 +2,11 @@
 
 const http = require("http");
 
-const RESULT = `| Desk | Height | Price |
+const RESULT = `I have the facts. Here is the text:
+
+=== TEXT ===
+
+| Desk | Height | Price |
 | --- | --- | --- |
 | Desk A | 62 to 127 cm | 399 |
 | Desk B | 70 to 120 cm | 289 |

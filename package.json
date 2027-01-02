@@ -1,6 +1,6 @@
 {
   "name": "automatio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Give an AI agent a task from the editor, and get its answer as a Markdown file in a new tab",
   "main": "./lib/main",
   "keywords": [
